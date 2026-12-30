@@ -24,7 +24,8 @@ To create a revolved surface by rotating a 2D profile around a specified axis us
 10. Inspect the resulting surface geometry.
 
 **OUTCOME**
-<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/885cdeb2-4c04-4b53-a5c7-132f39611375" />
+<img width="1600" height="901" alt="vacuum" src="https://github.com/user-attachments/assets/4fcb82a1-306f-4461-b4a9-e3ee398e0713" />
+
 
 
 ## Result
