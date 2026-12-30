@@ -35,4 +35,4 @@ To perform structural analysis of a simply supported beam using the Simulation a
 ## Result
 Successfully performed structural simulation of a simply supported beam in 3DEXPERIENCE and evaluated its deformation and stress distribution under the applied loading conditions.
 
-**LINK**https://drive.google.com/file/d/1Gj376LM5SvGvjmTgg5exsdBdifpulv7h/view?usp=drive_link
+**LINK** https://drive.google.com/drive/folders/1T53AzdY5CiCLfvR62sySCa_BVMaOLFDT?usp=sharing
