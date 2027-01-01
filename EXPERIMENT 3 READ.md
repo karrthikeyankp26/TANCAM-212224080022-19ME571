@@ -25,7 +25,8 @@ To create a 3D mechanical component using the Sweep feature by moving a selected
 10. Confirm the operation and inspect the resulting 3D geometry.
 
 **OUTCOME**
-<img width="1600" height="899" alt="7" src="https://github.com/user-attachments/assets/f59a0682-ec4d-4279-9f47-493e538d9ee6" />
+<img width="1600" height="949" alt="sweep" src="https://github.com/user-attachments/assets/d6c9c7bd-a027-43ed-851a-84251e667070" />
+
 
 
 
